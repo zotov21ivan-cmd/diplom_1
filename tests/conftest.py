@@ -23,16 +23,3 @@ def ingredient_mock():
 @pytest.fixture
 def empty_burger():
     return Burger()
-
-@pytest.fixture
-def burger_with_bun(bun_mock):
-    burger = Burger()
-    burger.set_buns(bun_mock)
-    return burger
-
-@pytest.fixture
-def burger_with_ingredients(bun_mock, ingredient_mock):
-    burger = Burger()
-    burger.set_buns(bun_mock)
-    burger.add_ingredient(ingredient_mock)
-    return burger
